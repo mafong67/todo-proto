@@ -1,0 +1,7 @@
+{
+  "name": "Lockd",
+  "description": "An AI-verified accountability to-do app where tasks require proof for completion.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
